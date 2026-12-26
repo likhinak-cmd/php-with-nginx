@@ -5,11 +5,17 @@ To run PHP with Nginx and a database (MySQL), the standard approach is using Doc
 ## Project Folder Structure 
 
 php-with-nginx/
+
 ├── docker-compose.yml
+
 ├── Dockerfile
+
 ├── nginx/
+
 │   └── default.conf
+
 └── src/
+
     └── index.php
 
 
